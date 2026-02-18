@@ -1,0 +1,20 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+build/
+.idea/
+*.iml
+*.log
+pubspec.lock
+
+# VS Code
+.vscode/
+
+# MacOS
+*.DS_Store
+
+# Android Studio
+*.iml
+.gradle/
+local.properties
